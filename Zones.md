@@ -1,5 +1,3 @@
-# Dungeon Zones
-
 **Zones are where treasure drops, mobs spawn, clank is detected, and from which artifacts are retrieved. Zones are a key part of the dungeon, and they generally replace the functionality of dispensers, hoppers, and shriekers.**
 
 ## Components
