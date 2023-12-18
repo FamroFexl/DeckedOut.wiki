@@ -1,5 +1,4 @@
-# Rates
-A Rate is an object used for implementing randomness in [Zones](https://github.com/FamroFexl/DeckedOut/wiki/Zones) such as item drops and mob spawns. It is used to distribute treasure throughout a [Zone](https://github.com/FamroFexl/DeckedOut/wiki/Zones), determine the likelihood of clank being added, or influence the type of mob that will spawn in a [Zone](https://github.com/FamroFexl/DeckedOut/wiki/Zones) area.
+**A Rate is an object used for implementing randomness in [Zones](https://github.com/FamroFexl/DeckedOut/wiki/Zones) such as item drops and mob spawns. It is used to distribute treasure throughout a [Zone](https://github.com/FamroFexl/DeckedOut/wiki/Zones), determine the likelihood of clank being added, or influence the type of mob that will spawn in a [Zone](https://github.com/FamroFexl/DeckedOut/wiki/Zones) area.**
 
 ## Components
 A Rate is composed of a list of key-value pairs of strings and integers. For each entry, the string defines the data, and the integer defines the weight (or chance) that data will be selected.
