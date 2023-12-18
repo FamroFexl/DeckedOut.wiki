@@ -1,4 +1,4 @@
-A dungeon is a loadable data map describing [Zones](https://github.com/FamroFexl/DeckedOut/wiki/Zones), max treasure and ember drops per level, and hazard commands.
+**A dungeon is a loadable data map describing [Zones](https://github.com/FamroFexl/DeckedOut/wiki/Zones), max treasure and ember drops per level, and hazard commands.**
 
 ## Components
 * **Max Clank** describes how high the clank can get in the dungeon before it is at max.
