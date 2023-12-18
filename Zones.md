@@ -2,16 +2,17 @@
 
 **Zones are where treasure drops, mobs spawn, clank is detected, and from which artifacts are retrieved. Zones are a key part of the dungeon, and they generally replace the functionality of dispensers, hoppers, and shriekers.**
 
-***
 
-Zones are composed of several components:
+
+## Components
+There are several components that every zone has:
 * A name, which indicates to you useful information about the zone, such as its location
 * Two Coordinates define the bounds of the zone
 * A level number indicates which level the zone is on
 * A Rate, which determines what the zone will do when activated. A Rate is composed of a key-value list of strings and integers. The string defines the data, and the integer defines the weight (or chance) that data will be selected when the Rate is picked.
-***
 
 
+## Types
 There are several zone types that you will use when designing:
 * Treasure Zones
   * Spawn treasure such as Coins, Keys, and Crowns both passively and actively.
